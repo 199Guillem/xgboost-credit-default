@@ -1,0 +1,92 @@
+{
+  "filas": 30000,
+  "tasa_impago_%": 22.12,
+  "split": {
+    "train": 19200,
+    "validacion": 4800,
+    "test": 6000
+  },
+  "mejor_iteracion": 135,
+  "baseline_logistica": {
+    "ROC_AUC": 0.7252,
+    "PR_AUC": 0.4915,
+    "recall_impago": 0.6285,
+    "precision_impago": 0.4193,
+    "matriz": [
+      [
+        3518,
+        1155
+      ],
+      [
+        493,
+        834
+      ]
+    ]
+  },
+  "xgboost": {
+    "ROC_AUC": 0.782,
+    "PR_AUC": 0.5578,
+    "recall_impago": 0.6345,
+    "precision_impago": 0.4579,
+    "matriz": [
+      [
+        3676,
+        997
+      ],
+      [
+        485,
+        842
+      ]
+    ]
+  },
+  "umbrales_xgboost": {
+    "0.3": {
+      "ROC_AUC": 0.782,
+      "PR_AUC": 0.5578,
+      "recall_impago": 0.8915,
+      "precision_impago": 0.3016,
+      "matriz": [
+        [
+          1934,
+          2739
+        ],
+        [
+          144,
+          1183
+        ]
+      ]
+    },
+    "0.4": {
+      "ROC_AUC": 0.782,
+      "PR_AUC": 0.5578,
+      "recall_impago": 0.7453,
+      "precision_impago": 0.3726,
+      "matriz": [
+        [
+          3008,
+          1665
+        ],
+        [
+          338,
+          989
+        ]
+      ]
+    },
+    "0.5": {
+      "ROC_AUC": 0.782,
+      "PR_AUC": 0.5578,
+      "recall_impago": 0.6345,
+      "precision_impago": 0.4579,
+      "matriz": [
+        [
+          3676,
+          997
+        ],
+        [
+          485,
+          842
+        ]
+      ]
+    }
+  }
+}
